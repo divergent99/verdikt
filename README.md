@@ -1,6 +1,6 @@
 <div align="center">
 
-![Verdikt Banner](assets/banner.png)
+![Verdikt Banner](assets/Banner.jpg)
 
 # Verdikt
 
@@ -35,7 +35,7 @@ Verdikt runs a council of 5 specialist AI agents in parallel against your upload
 
 ## Demo
 
-![Verdikt Demo](assets/demo.png)
+![Verdikt Demo](assets/Demo.png)
 
 ---
 
