@@ -1,0 +1,40 @@
+# ── Environment & secrets ─────────────────────────────────────
+.env
+*.pem
+*.key
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+/verdikt-env
+
+# ── Vector store (local DB, can be large) ────────────────────
+.verdikt_chroma/
+
+# ── Uploaded files (temp dir, never commit) ───────────────────
+tmp/
+uploads/
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
